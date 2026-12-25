@@ -10,11 +10,11 @@ I care most about what happens when the model is wrong: **fail-closed guardrails
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-devadarshsingh.vercel.app-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQuNSIgcnk9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D)](https://devadarshsingh.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-A2105s-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/A2105s)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-goadarsh-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/goadarsh/)
-[![X](https://img.shields.io/badge/X-goadarsh-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/goadarsh)
-[![LeetCode](https://img.shields.io/badge/LeetCode-A2105s-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/A2105s/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQuNSIgcnk9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D)](https://goadarsh.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/A2105s)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/goadarsh/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/goadarsh)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/A2105s/)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=A2105s&color=gray&style=flat-square&label=Profile+views)](https://github.com/A2105s)
 [![Followers](https://img.shields.io/github/followers/A2105s?style=flat-square&logo=github&label=Followers&color=181717)](https://github.com/A2105s?tab=followers)
@@ -25,9 +25,6 @@ I care most about what happens when the model is wrong: **fail-closed guardrails
 | --- | --- | --- |
 | [Sanchay](https://github.com/A2105s/SanchayNew) · [live](https://sanchaynew.vercel.app) | Government-to-government public-asset platform for Gwalior: police stations and departments discover, request and share idle vehicles instead of buying new ones. A multi-provider LLM harness (Gemini, NVIDIA, OpenRouter, Groq, Mistral) with runtime failover extracts asset documents and drafts operations summaries. The AI explains policy while server-side rules decide allocations — seized ≠ bookable, enforced fail-closed with a hash-chained audit ledger and a six-role permission model. | Next.js 16, React 19, TypeScript, Supabase (PostgreSQL), Prisma, MapLibre GL, Zod |
 | [Pramaan IPDR](https://pramaanipdr.vercel.app) | B-party intelligence and IPDR correlation for law-enforcement cyber investigation teams. Ingests and normalizes telecom logs across Jio, Airtel, Vi, BSNL and DoT formats, separates genuine peer-to-peer traffic from relay/CDN noise, flags VoIP apps, MAC reuse and tower hotspots, and exports forensic reports (CSV, HTML, PDF, GraphML). | Next.js, Polars, TimescaleDB, Redis, Docker |
-| [AmiManim](https://github.com/A2105s/AmiManim) | AI animation studio for Amity University educators: describe a concept in plain English, Gemini writes the Manim code, preview and export as MP4. | Next.js, TypeScript, Firebase, Gemini API |
-| [karana](https://github.com/A2105s/karana) | Hackathon MVP for Gwalior's government departments: one live map of road and utility works that detects clashing projects, scores the financial-waste risk with AI, and drafts merged tenders. Field engineers can query it by voice in Hindi. | Next.js, TypeScript, Leaflet, Groq, Gemini |
-| [45daysofcode](https://github.com/A2105s/45daysofcode) | Coding-challenge platform for Amity University students: a daily problem at four difficulty levels for 45 days, streak tracking with break detection, and separate student and admin dashboards. | React, TypeScript, Vite, Firebase |
 
 ## Hackathons
 
@@ -89,7 +86,7 @@ Agent harnesses · Context engineering · Evals · RAG · MCP tool integration �
 ## Get in touch
 
 - Email: officialadarsh.in@gmail.com
-- Portfolio: [devadarshsingh.vercel.app](https://devadarshsingh.vercel.app)
+- Portfolio: [goadarsh.vercel.app](https://goadarsh.vercel.app/)
 - LinkedIn: [in/goadarsh](https://www.linkedin.com/in/goadarsh/)
 - X: [@goadarsh](https://x.com/goadarsh)
 - LeetCode: [u/A2105s](https://leetcode.com/u/A2105s/)
