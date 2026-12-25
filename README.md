@@ -1,54 +1,95 @@
-<h1 align="center">Hi 👋, I'm Adarsh</h1>
-<h3 align="center">Development Acumen - Apps & Software | Product Creator | Disciplined Learner.</h3>
+# Adarsh Singh
 
-## ABOUT
+**AI Engineer — Agent Systems & LLM Orchestration** · Gwalior, India
 
-- 📺 Some Videos Here: [https://www.youtube.com/@yourchannel](https://www.youtube.com/@yourchannel)
+B.Tech CSE @ Amity University Gwalior, 2024–2028
 
-## LET'S CONNECT:
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/AdarshSingh1913)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@yourchannel)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devadarshsingh)
-[![Behance](https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?style=for-the-badge&logo=Pinterest&logoColor=white)](https://www.pinterest.com/)
+I build agent systems where the model advises and the server decides. Shipped **Sanchay**, a government-to-government public-asset platform running a multi-provider LLM harness with automatic failover, and **Pramaan IPDR**, a telecom-log correlation engine built against the Gwalior Police's official hackathon problem statement — winning team. Currently deep in **harness engineering, context engineering, evals, RAG and MCP tool integration**. Open to AI engineering internships.
 
-## TECH STACK:
-| Domain | Tools |
-|------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Game Dev Engines | ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) |
-| Publishing Platforms | ![Play Store](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white) ![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) |
-| Programming Languages | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-00599C?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) |
-| Documentation Tools | ![GitBook](https://img.shields.io/badge/GitBook-%23000000.svg?style=for-the-badge&logo=gitbook&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?style=for-the-badge&logo=obsidian&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) |
-| DevOps & CI/CD | ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) |
-| Databases | ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) |
-| Frameworks | ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) |
-| Hosting/SAAS | ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) |
-| Code Editors & IDEs | ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Android Studio](https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9A825?style=for-the-badge&logo=googlecolab&logoColor=white) |
-| Design & Creative Tools | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) |
-| Hardware | ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) |
-| Freelance Platforms | ![Upwork](https://img.shields.io/badge/UpWork-6FDA44?style=for-the-badge&logo=Upwork&logoColor=white) ![AngelList](https://img.shields.io/badge/AngelList-%23D4D4D4.svg?style=for-the-badge&logo=AngelList&logoColor=black) ![Behance](https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white) |
-| Version Control | ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) |
-| Operating Systems | ![macOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) |
+I care most about what happens when the model is wrong: **fail-closed guardrails, deterministic server-side rules, Zod-validated structured outputs, and tamper-evident audit ledgers**.
 
-## GITHUB STATS
+## Connect
 
-<p align="center">
-	<img width="82%" src="https://github-readme-streak-stats.herokuapp.com/?user=A2105s&hide_border=true" alt="GitHub Streak Stats" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-devadarshsingh.vercel.app-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQuNSIgcnk9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D)](https://devadarshsingh.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-A2105s-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/A2105s)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-devadarshsingh-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/devadarshsingh)
+[![X](https://img.shields.io/badge/X-AdarshSingh1913-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AdarshSingh1913)
+[![LeetCode](https://img.shields.io/badge/LeetCode-A2105s-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/A2105s/)
 
-<picture>
-	<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/A2105s/A2105s/output/github-contribution-grid-snake-dark.svg">
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/A2105s/A2105s/output/github-contribution-grid-snake.svg">
-	<img width="100%" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/A2105s/A2105s/output/github-contribution-grid-snake.svg">
-</picture>
+[![Profile Views](https://komarev.com/ghpvc/?username=A2105s&color=gray&style=flat-square&label=Profile+views)](https://github.com/A2105s)
+[![Followers](https://img.shields.io/github/followers/A2105s?style=flat-square&logo=github&label=Followers&color=181717)](https://github.com/A2105s?tab=followers)
 
-<p align="center">
-	<img width="100%" src="https://raw.githubusercontent.com/A2105s/A2105s/main/github-metrics.svg" alt="Metrics" />
-</p>
+## What I've built
 
-<p align="center">
-	<img width="100%" src="https://github-profile-trophy.vercel.app/?username=A2105s&theme=onestar&no-frame=true&row=1&column=4" alt="GitHub Achievements" />
-</p>
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Sanchay](https://github.com/A2105s/SanchayNew) · [live](https://sanchaynew.vercel.app) | Government-to-government public-asset platform for Gwalior: police stations and departments discover, request and share idle vehicles instead of buying new ones. A multi-provider LLM harness (Gemini, NVIDIA, OpenRouter, Groq, Mistral) with runtime failover extracts asset documents and drafts operations summaries. The AI explains policy while server-side rules decide allocations — seized ≠ bookable, enforced fail-closed with a hash-chained audit ledger and a six-role permission model. | Next.js 16, React 19, TypeScript, Supabase (PostgreSQL), Prisma, MapLibre GL, Zod |
+| [Pramaan IPDR](https://pramaanipdr.vercel.app) | B-party intelligence and IPDR correlation for law-enforcement cyber investigation teams. Ingests and normalizes telecom logs across Jio, Airtel, Vi, BSNL and DoT formats, separates genuine peer-to-peer traffic from relay/CDN noise, flags VoIP apps, MAC reuse and tower hotspots, and exports forensic reports (CSV, HTML, PDF, GraphML). | Next.js, Polars, TimescaleDB, Redis, Docker |
+| [AmiManim](https://github.com/A2105s/AmiManim) | AI animation studio for Amity University educators: describe a concept in plain English, Gemini writes the Manim code, preview and export as MP4. | Next.js, TypeScript, Firebase, Gemini API |
+| [karana](https://github.com/A2105s/karana) | Hackathon MVP for Gwalior's government departments: one live map of road and utility works that detects clashing projects, scores the financial-waste risk with AI, and drafts merged tenders. Field engineers can query it by voice in Hindi. | Next.js, TypeScript, Leaflet, Groq, Gemini |
+| [45daysofcode](https://github.com/A2105s/45daysofcode) | Coding-challenge platform for Amity University students: a daily problem at four difficulty levels for 45 days, streak tracking with break detection, and separate student and admin dashboards. | React, TypeScript, Vite, Firebase |
+
+## Hackathons
+
+- **Winning team** — Cyber Security Hackathon 2026, Gwalior Police Cyber Crime Investigation Cell. Presented Pramaan IPDR against the official IPDR B-party extraction problem statement.
+- **1st place** — Smart India Hackathon 2025, internal round. Team Parakram, Amity University MP.
+- **3rd place** — Cyber Suraksha Safe Click Hackathon, MP Police Cyber Awareness Campaign, Gwalior Zone.
+
+## Experience
+
+- **Google Student Ambassador — Gemini AI** (Google, via Ping Network; Aug–Dec 2025). Selected for a limited national cohort. Ran AI workshops and live demos for 100+ students on Gemini API integration, prompt caching and generative app design, and built a campus AI developer group from zero.
+- **Technical Coordinator, Amity Coding Club** (Jul 2024–present). Promoted from Technical Assistant within 7 months. Direct strategy, roadmap and operations for a 50+ member community, and lead development of the club's internal platforms, Git workflow and pull-request review standards.
+
+## Skills
+
+**Languages**
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://dev.java)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29)
+[![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge)](https://www.postgresql.org)
+
+**AI & Agents**
+
+Agent harnesses · Context engineering · Evals · RAG · MCP tool integration · Prompt caching · Structured outputs (Zod) · Fail-closed guardrails · Multi-provider fallback routing
+
+[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://ai.google.dev)
+[![MCP](https://img.shields.io/badge/MCP-181717?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
+[![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)](https://zod.dev)
+
+**Frontend**
+
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![MapLibre GL](https://img.shields.io/badge/MapLibre%20GL-396CB2?style=for-the-badge&logo=maplibre&logoColor=white)](https://maplibre.org)
+[![Leaflet](https://img.shields.io/badge/Leaflet-199000?style=for-the-badge&logo=leaflet&logoColor=white)](https://leafletjs.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+
+**Data**
+
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
+[![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black)](https://www.timescale.com)
+[![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
+[![Polars](https://img.shields.io/badge/Polars-0075FF?style=for-the-badge&logo=polars&logoColor=white)](https://pola.rs)
+[![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
+
+**Infra & Tooling**
+
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org)
+
+## Get in touch
+
+- Email: officialadarsh.in@gmail.com
+- Portfolio: [devadarshsingh.vercel.app](https://devadarshsingh.vercel.app)
+- LinkedIn: [in/devadarshsingh](https://www.linkedin.com/in/devadarshsingh)
+- X: [@AdarshSingh1913](https://x.com/AdarshSingh1913)
+- LeetCode: [u/A2105s](https://leetcode.com/u/A2105s/)
